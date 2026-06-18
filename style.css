@@ -7,38 +7,34 @@
 /* HEADER/CABEÇALHO */
 
 header {
-    background-image: linear-gradient(to bottom, rgb(118, 77, 2), orange);
-    width: 100%;
-    position: fixed;
-    padding: 5px;
-    z-index: 10;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
+background-color: white;
+border-bottom: 1px solid black; 
+width: 100%; position: fixed;
+z-index: 10; height: 90px;
+display: flex; align-items: center;
+ justify-content: space-between;
+padding: 0px 10px 0px 10px;
     
 }
 
-.header-top {
+
+
+.socialmedia-box {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 2rem;
-    position: relative;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    
+    
 }
 
-.left-box {
-    display: flex;
-    align-items: center;
-    position: absolute;
-    left: 20px;
-}
 
 
 .menu {
-    text-align: center;
     display: flex;
     justify-content: center;
-    gap: 10px;
+    gap: 15px;
+    margin-right: 20px;
 
 }
 
@@ -48,41 +44,35 @@ ul {
 
 
 .sub-menu {
-    font-family: "Poppins";
-    font-size: 20px;
-    font-weight: bolder;
-    color: rgb(131, 85, 1);
-    text-decoration: none;
+font-family: "Poppins";
+font-size: 20px;
+font-weight: bolder; 
+color: black;
+text-decoration: none;
+border-bottom: 0px solid pink;
+border-radius: 4px; 
+
 }
 
 .sub-menu:hover {
-    background-color: rgb(131, 85, 1);
-    color: orange;
-    transition: 0.3s;
-    border-radius: 5px;
+border-bottom-width: 4px;
+transition: 0.3s ease-out;
 }
 
 
 
 #title {
-    margin-top: 30px;
-    margin-bottom: 20px;
-    text-align: center;
-    font-family: 'BBH Sans Bartle';
-    font-size: 25px;
-    color: rgb(0, 78, 147);
-    text-shadow: 2px 2px rgb(0, 0, 95);
-    
+    font-family: 'Barlow Condensed';
+    font-weight: 800;
+    font-size: 45px;
+    color: #FFB4CC;
+    text-shadow: 1px 1px rgb(255, 220, 226), -1px -1px #963454;
+    margin-left: 20px;
+    width: 500px;
     
 }
 
 
-#logo {
-    width: 100px;
-    height: 100px;
-    border-radius: 50%;
-
-}
 
 .redes-sociais {
     font-family: 'Times New Roman', Times, serif;
@@ -93,19 +83,15 @@ ul {
 }
 
 #youtube {
-    margin-left: 5px;
-    margin-bottom: 3.3em;
     background-image: url('youtube-logo.webp');
     background-repeat: no-repeat;
     background-position: left center;
     background-size: 40px 40px;
     padding-left: 35px;
-    bottom: 16px;
+    
 }
 
 #instagram {
-    margin-left: 5px;
-    margin-bottom: 3.3em;
     background-image: url('icone-instagram.png');
     background-repeat: no-repeat;
     background-position: left center;
@@ -117,11 +103,18 @@ ul {
 /* CONTEÚDO PRINCIPAL/MAIN CONTENT */
 
 body {
-    background-image: url("fondo-inconsútil-del-vector-de-la-matemáticas-con-las-fórmulas-los-diagramas-y-ecuaciones-manuscritos-en-un-papel-blanco-145507710.webp");
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
+    background-color: white;
     min-height: 100vh;
+
+}
+
+article {
+    width: 100%;
+}
+
+#presentation {
+    display: flex;
+    flex-direction: column;
 }
 
 .main-content {
@@ -130,7 +123,7 @@ body {
     top: 0;
     z-index: 5;
     margin: 0 auto;
-    max-width: 1400px;
+    max-width: 100%;
     min-height: 100vh;
     padding-top:10em;
     box-shadow: rgb(127, 127, 127) 2px 2px 7px;
@@ -138,6 +131,8 @@ body {
     flex-wrap: wrap;
     
 }
+
+
 
 .titulocomum {
     font-family: "Poppins";
@@ -160,7 +155,7 @@ body {
     background-color:rgb(3, 0, 84);
     padding-top: 5px;
     border: 15px solid orange;
-    margin-top: 20em;
+    
     
 }
 
@@ -189,6 +184,14 @@ body {
     font-size: 80%;
 }
 
+.paragrafo-comum2 {
+    font-family: "Poppins";
+    color: black;
+    font-size: 80%;
+    font-weight: 300;
+    text-align: justify;
+}
+
 #exercise-box {
     display: flex;
     flex-wrap: wrap;
@@ -197,42 +200,60 @@ body {
 }
 
 .exercise-cards{
-    width: 280px;
-    height: 375px;
-    margin: 0px 10px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 300px;
+    height: 300px;
     text-decoration: none;
     color: black;
     font-family: "Poppins";
     font-size: 20px;
     font-weight: bold;
-    text-align: center;
-    align-content: center;
     background-color:white;
     box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
-    background-repeat: no-repeat;
+    border-radius: 5px;
 }
 
 #card1{
-    background-image: url('adicao-subtracao-multiplicacao-divisao.avif');
+    background-color: pink;
     background-size: 100% 100%;
 }
 
 #card2{
-    background-image: url('mao-desenhada-matematica-geometria-simbolos-de-trigonometria-simbolos-matematicos-no-fundo-da-pagina-do-caderno_641602-394.avif');
+    background-color: rgb(107, 176, 255);
     background-size: 100% 100%;
 }
 
 #card3{
-    background-image: url('colecao-de-desenhos-matematicos_341841-1071.avif');
+    background-color: rgb(255, 255, 170);
     background-size: 100% 100%;
 }
 
-.desenho1 {
-    top: -594px;
+.second-section {
+    margin-bottom: 28em;
+    margin-left: 15px;
     width: 50%;
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%);
-    max-width: 600px;
-    
 }
+
+.desenho1 {
+    position: relative;
+    left: 20%;
+    height: 460px;
+    width: 450px;
+    overflow: hidden;
+}
+
+
+#desenho-section {
+    margin-bottom: 100px;
+    height: 600px;
+    width: 38%;
+    background-color: pink;
+    border-radius: 40% 30% 0% 20%;
+    position: absolute;
+    right: 0;
+    top: 12em;
+}
+
